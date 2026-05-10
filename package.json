@@ -1,0 +1,41 @@
+{
+  "name": "helpdesk-ai",
+  "version": "0.4.2",
+  "private": true,
+  "description": "AI-assisted customer support helpdesk. Demo repo for exercising Attestly's scanner.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@aws-sdk/client-s3": "^3.659.0",
+    "@clerk/nextjs": "^7.3.1",
+    "@neondatabase/serverless": "^1.1.0",
+    "@sentry/nextjs": "^8.32.0",
+    "@vercel/analytics": "^1.3.1",
+    "drizzle-orm": "^0.45.0",
+    "next": "^15.1.0",
+    "openai": "^4.74.0",
+    "posthog-js": "^1.180.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "resend": "^4.0.0",
+    "stripe": "^17.5.0",
+    "twilio": "^5.4.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^15.1.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
